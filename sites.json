@@ -12113,7 +12113,7 @@
   },
   {
     "id": 1699,
-    "url": "https://bobmetzia.com/",
+    "url": "https://laad-matchmaking.com/",
     "name": "לעד",
     "category": 20,
     "level": 2,
@@ -12197,6 +12197,86 @@
     "name": "דילר - כל המבצעים מהרשתות במקום אחד",
     "category": 4,
     "level": 3,
+    "gender": 0
+  },
+  {
+    "id": 1710,
+    "url": "https://www.smartschool.co.il/",
+    "name": "סמארט סקול | Smart School",
+    "category": 2,
+    "level": 2,
+    "gender": 0
+  },
+  {
+    "id": 1711,
+    "url": "https://psagot-center.co.il/",
+    "name": "מדרשת פסגות",
+    "category": 13,
+    "level": 2,
+    "gender": 0
+  },
+  {
+    "id": 1712,
+    "url": "https://meadrin.netlify.app/",
+    "name": "מסעדות מהדרין בצפון",
+    "category": 16,
+    "level": 1,
+    "gender": 0
+  },
+  {
+    "id": 1713,
+    "url": "https://beit-hamidrash-idf.github.io/site-2026/",
+    "name": "בית המדרש להלכה - צה\"ל",
+    "category": 6,
+    "level": 2,
+    "gender": 0
+  },
+  {
+    "id": 1714,
+    "url": "https://smartchord.de/docs/",
+    "name": "smartChord",
+    "category": 7,
+    "level": 3,
+    "gender": 0
+  },
+  {
+    "id": 1715,
+    "url": "https://cateringhapnina.co.il/",
+    "name": "קייטרינג הפנינה ",
+    "category": 16,
+    "level": 1,
+    "gender": 0
+  },
+  {
+    "id": 1716,
+    "url": "https://hadadbros.com/",
+    "name": "האחים חדד | יודאיקה",
+    "category": 19,
+    "level": 1,
+    "gender": 0
+  },
+  {
+    "id": 1717,
+    "url": "https://haravkook.com/",
+    "name": "חצי דקה הרב קוק",
+    "category": 1,
+    "level": 1,
+    "gender": 0
+  },
+  {
+    "id": 1718,
+    "url": "https://netube.co.il/",
+    "name": "NeTube - סרטונים מאושרים בנטפרי",
+    "category": 10,
+    "level": 2,
+    "gender": 0
+  },
+  {
+    "id": 1719,
+    "url": "https://maamorim.com/",
+    "name": "Maamorim.com | מאמרים",
+    "category": 1,
+    "level": 1,
     "gender": 0
   }
 ]
