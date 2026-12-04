@@ -248,5 +248,10 @@
     "value": "https://www.delta.com/us/en/advisories/other-alerts/",
     "level": 3,
     "gender": 0
+  },
+  {
+    "value": "https://claude.ai/artifact/UXvzgypwLNBwrQySXRxfdK",
+    "level": 2,
+    "gender": 0
   }
 ]
